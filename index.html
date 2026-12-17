@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Los Coge Pitos</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://unpkg.com" />
+  </head>
+  <body class="bg-white text-white font-sans antialiased">
+    <header
+      class="px-50 w-full h-10%"
+    >
+      <div id="Barradepestañas" class="bg-white flex flex-row justify-between items-center  py-2">
+        <div>
+          <label id="Nombreempresa" class="text-xl font-bold text-black font-serif" 
+            >Jose y Sebas los mascapitos</label
+          >
+        </div>
+        <div>
+          <nav>
+            <ul class="flex space-x-4 text-lg">
+              <li><a href="#" class="text-gray-600 hover:text-gray-800 font-serif" >Inicio</a></li>
+              <li><a href="#" class="text-gray-600 hover:text-gray-800 font-serif">Servicios</a></li>
+              <li><a href="#" class="text-gray-600 hover:text-gray-800 font-serif">Contacto</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <div>
+  <!-- Redes sociales (Facebook e Instagram) con z-50 para quedar siempre encima -->
+  <div id="redes-sociales1" class="fixed z-50 flex flex-col right-0 top-1/2 -translate-y-1/2 space-y-1 bg-transparent rounded-l-lg shadow-lg">
+    <div class="w-15">
+      <a href="https://www.facebook.com/satingenieria" target="_blank" class="text-gray-600 hover:text-gray-800">
+        <img src="content/facebook.webp" alt="Facebook">
+      </a>
+    </div> 
+    <div class="w-15">
+      <a href="https://www.instagram.com/satingenieria" target="_blank" class="text-gray-600 hover:text-gray-800">
+        <img src="content/instagram.png" alt="Instagram">
+      </a>
+    </div>
+  </div>
+
+  <!-- WhatsApp con z-50 para quedar siempre encima -->
+  <div class="w-15 fixed z-50 flex flex-col right-4 bottom-4 bg-white rounded-full shadow-lg">
+    <a href="https://wa.me/message/PLQQDTKZENVEG1" target="_blank" class="text-gray-600 hover:text-gray-800">
+      <img src="content/whatsapp.jpg" alt="WhatsApp" class="rounded-full">
+    </a>
+  </div>
+
+  <!-- Contenedor de imágenes: h-[90vh] le da altura real del 90% de la pantalla -->
+  <div class="w-full h-[100vh] relative overflow-hidden">
+    <div id="imageninicio1" class="slide w-full h-full">
+      <img src="content/IMAGENES INICIO/Gonzalo y Carlos.jpg" alt="Logo de la empresa" class="w-full h-full object-cover object-center">
+    </div>
+    <div id="imageninicio2" class="slide hidden w-full h-full">
+      <img src="content/IMAGENES INICIO/prueba1.JPG" alt="Logo de la empresa" class="w-full h-full object-cover object-center">
+    </div>
+    <div id="imageninicio3" class="slide hidden w-full h-full">
+      <img src="content/IMAGENES INICIO/jose y sebas.jpeg" alt="Logo de la empresa" class="w-full h-full object-cover object-center">
+    </div>
+  </div>
+</div>
+
+    <script src="https://unpkg.com"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
